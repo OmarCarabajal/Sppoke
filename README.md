@@ -89,7 +89,7 @@ La terminal tiene que soportar UTF-8 para que se vean bien las tildes.
 
 ## 📸 Capturas
 
-[sppoke](imagenes/scrshot.png)
+![sppoke](imagenes/scrshot.png)
 
 ---
 
