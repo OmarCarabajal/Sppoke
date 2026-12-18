@@ -1,6 +1,6 @@
 sppoke
-voces/*.onnx
-voces/*.onnx.json
+datos/*
+!datos/.gitkeep
+voces/*
+!voces/.gitkeep
 *.wav
-nombre
-*.txt
