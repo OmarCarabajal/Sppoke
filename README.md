@@ -4,8 +4,7 @@
 
 Este software forma parte de la serie de programas desarrollados originalmente entre 2017 y 2019.
 
-Sppoke es un lector: escribís un texto y te lo lee en voz alta.
-Nada más, y nada menos. El que lo quiera ampliar, que lo amplíe.
+Sppoke es un lector de texto.
 
 ---
 
