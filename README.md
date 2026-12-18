@@ -12,7 +12,6 @@ Sppoke es un lector de texto.
 
 La interfaz es bastante intuitiva:
 
-- Al entrar te pide tu nombre y te saluda.
 - Escribís el texto y se lee con **Esc**.
 - Con **1** empezás un texto nuevo.
 - Con **Ctrl+Q** salís.
