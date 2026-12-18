@@ -1,0 +1,6 @@
+sppoke
+voces/*.onnx
+voces/*.onnx.json
+*.wav
+nombre
+*.txt
