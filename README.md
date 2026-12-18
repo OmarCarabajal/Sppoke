@@ -1,4 +1,4 @@
-# 🗣 Sppoke 1.0 — texto a voz, escrito en C
+## 🗣 Sppoke 1.0 — texto a voz escrito en C
 
 ## 📜 Historia del proyecto
 
